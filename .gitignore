@@ -1,0 +1,4 @@
+node_modules
+dist
+# Originais pesados: node ferramentas/baixar.mjs baixa de novo
+acervo
