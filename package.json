@@ -8,6 +8,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
+    "publicar": "npm test && npm run build && node ferramentas/publicar.mjs",
     "esculpir": "node ferramentas/esculpir.mjs"
   },
   "devDependencies": {

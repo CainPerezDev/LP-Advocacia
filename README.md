@@ -11,6 +11,8 @@ npm run dev
 
 `npm test` roda os testes. `npm run build` gera a versão para publicar na pasta `dist`.
 
+No ar: <https://cainperezdev.github.io/LP-Advocacia/>. Depois de mudar algo, `npm run publicar` testa, monta e atualiza esse endereço. Enviar só o código (`git push`) não muda o site.
+
 ## Onde mexer
 
 | Quero mudar | Arquivo |
